@@ -41,7 +41,10 @@ I created this repository to:
 ### Web Development & APIs
 - **Django REST API Project** — Building and structuring RESTful APIs using Django REST Framework
 - **Flask Form Project** — Handling web forms and user input with Flask
-- **Django Projects** — Web application development using Django
+- **Django Projects** — Web application development using Django, including a blog app
+
+### Voice Assistant
+- **AI Voice Assistant** — A command-line conversational assistant powered by the ElevenLabs Conversational AI SDK. It reads the agent ID and API key from a local environment file and uses the system microphone and audio output.
 
 ### Databases & Web Scraping
 - **Database Operations** — Working with databases and performing CRUD operations
@@ -74,6 +77,8 @@ Python_learnings/
 ├── DjangoRestAPI-.../               # Django REST API project
 ├── FlaskForm-.../                   # Flask web form project
 ├── My_Django_Projects/              # Django-based web projects
+├── My_Django_Projects_2/            # Django website and blog app
+├── Ai_Voice_Assistant/              # ElevenLabs conversational voice assistant
 ├── WebScraping-.../                 # Web scraping practice
 │
 ├── Number guessing game.py
@@ -84,6 +89,29 @@ Python_learnings/
 ├── prime numbers.py
 └── Other Python practice files
 ```
+
+## Run the voice assistant
+
+The assistant needs Python and an ElevenLabs agent configured for conversational AI. From the repository root, install its Python packages:
+
+```bash
+python -m pip install elevenlabs python-dotenv certifi
+```
+
+Create `Ai_Voice_Assistant/.env` with your own credentials:
+
+```dotenv
+AGENT_ID=your_agent_id
+API_KEY=your_elevenlabs_api_key
+```
+
+Then start the assistant:
+
+```bash
+python Ai_Voice_Assistant/voice_assistant.py
+```
+
+Keep `.env` local. The repository ignores environment files and Python bytecode.
 
 ---
 
