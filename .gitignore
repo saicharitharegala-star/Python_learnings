@@ -1,1 +1,8 @@
 .DS_Store
+
+# Local credentials and Python bytecode
+.env
+**/.env
+__pycache__/
+**/__pycache__/
+*.py[cod]

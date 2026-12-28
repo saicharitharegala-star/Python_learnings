@@ -16,11 +16,9 @@ Including another URLconf
 """
 
 from django.contrib import admin
-from django.urls import path , include
-
-from My_Django_Projects_2.mywebsite import blogs
-
+from django.urls import path
+from ... import blogs
 urlpatterns = [
     path("admin/", admin.site.urls),
-    path("blog/", include(blogs.urls)),
+    path("blog/", blogs.urls),
 ]
